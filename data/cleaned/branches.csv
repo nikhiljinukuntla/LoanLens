@@ -1,0 +1,61 @@
+branch_id,branch_name,city,state,region
+BR001,Hyderabad - Main Branch,Hyderabad,Telangana,South
+BR002,Bengaluru - Main Branch,Bengaluru,Karnataka,South
+BR003,Chennai - Main Branch,Chennai,Tamil Nadu,South
+BR004,Kochi - Main Branch,Kochi,Kerala,South
+BR005,Visakhapatnam - Main Branch,Visakhapatnam,Andhra Pradesh,South
+BR006,Coimbatore - Main Branch,Coimbatore,Tamil Nadu,South
+BR007,Warangal - Main Branch,Warangal,Telangana,South
+BR008,Vijayawada - Main Branch,Vijayawada,Andhra Pradesh,South
+BR009,Mysuru - Main Branch,Mysuru,Karnataka,South
+BR010,Thiruvananthapuram - Main Branch,Thiruvananthapuram,Kerala,South
+BR011,Mumbai - Main Branch,Mumbai,Maharashtra,West
+BR012,Pune - Main Branch,Pune,Maharashtra,West
+BR013,Ahmedabad - Main Branch,Ahmedabad,Gujarat,West
+BR014,Surat - Main Branch,Surat,Gujarat,West
+BR015,Nagpur - Main Branch,Nagpur,Maharashtra,West
+BR016,Delhi - Main Branch,Delhi,Delhi,North
+BR017,Gurugram - Main Branch,Gurugram,Haryana,North
+BR018,Jaipur - Main Branch,Jaipur,Rajasthan,North
+BR019,Lucknow - Main Branch,Lucknow,Uttar Pradesh,North
+BR020,Chandigarh - Main Branch,Chandigarh,Chandigarh,North
+BR021,Noida - Main Branch,Noida,Uttar Pradesh,North
+BR022,Kolkata - Main Branch,Kolkata,West Bengal,East
+BR023,Bhubaneswar - Main Branch,Bhubaneswar,Odisha,East
+BR024,Patna - Main Branch,Patna,Bihar,East
+BR025,Guwahati - Main Branch,Guwahati,Assam,East
+BR026,Bhopal - Main Branch,Bhopal,Madhya Pradesh,Central
+BR027,Indore - Main Branch,Indore,Madhya Pradesh,Central
+BR028,Raipur - Main Branch,Raipur,Chhattisgarh,Central
+BR029,Chennai - MG Road,Chennai,Tamil Nadu,South
+BR030,Delhi - MG Road,Delhi,Delhi,North
+BR031,Pune - MG Road,Pune,Maharashtra,West
+BR032,Thiruvananthapuram - MG Road,Thiruvananthapuram,Kerala,South
+BR033,Mysuru - MG Road,Mysuru,Karnataka,South
+BR034,Chandigarh - MG Road,Chandigarh,Chandigarh,North
+BR035,Patna - MG Road,Patna,Bihar,East
+BR036,Chennai - Station Road,Chennai,Tamil Nadu,South
+BR037,Delhi - Station Road,Delhi,Delhi,North
+BR038,Coimbatore - MG Road,Coimbatore,Tamil Nadu,South
+BR039,Indore - MG Road,Indore,Madhya Pradesh,Central
+BR040,Guwahati - MG Road,Guwahati,Assam,East
+BR041,Delhi - Civil Lines,Delhi,Delhi,North
+BR042,Lucknow - MG Road,Lucknow,Uttar Pradesh,North
+BR043,Ahmedabad - MG Road,Ahmedabad,Gujarat,West
+BR044,Kolkata - MG Road,Kolkata,West Bengal,East
+BR045,Mumbai - MG Road,Mumbai,Maharashtra,West
+BR046,Vijayawada - MG Road,Vijayawada,Andhra Pradesh,South
+BR047,Visakhapatnam - MG Road,Visakhapatnam,Andhra Pradesh,South
+BR048,Chennai - Civil Lines,Chennai,Tamil Nadu,South
+BR049,Ahmedabad - Station Road,Ahmedabad,Gujarat,West
+BR050,Mumbai - Station Road,Mumbai,Maharashtra,West
+BR051,Delhi - Industrial Area,Delhi,Delhi,North
+BR052,Hyderabad - MG Road,Hyderabad,Telangana,South
+BR053,Mumbai - Civil Lines,Mumbai,Maharashtra,West
+BR054,Thiruvananthapuram - Station Road,Thiruvananthapuram,Kerala,South
+BR055,Chennai - Industrial Area,Chennai,Tamil Nadu,South
+BR056,Nagpur - MG Road,Nagpur,Maharashtra,West
+BR057,Mumbai - Industrial Area,Mumbai,Maharashtra,West
+BR058,Coimbatore - Station Road,Coimbatore,Tamil Nadu,South
+BR059,Chennai - Ring Road,Chennai,Tamil Nadu,South
+BR060,Kolkata - Station Road,Kolkata,West Bengal,East
